@@ -209,6 +209,83 @@ const questions: RawQuestion[] = [
   { sub: 'anos2000', q: 'Qual banda gravou "Mr. Brightside" (2004)?', a: 'The Killers', w: ['The Strokes', 'Franz Ferdinand', 'Kings of Leon'], fact: 'Apesar do som britânico, a banda é de Las Vegas, nos EUA.' },
   { sub: 'anos2000', q: 'Qual cantor gravou "Yeah!" (2004) com Lil Jon e Ludacris?', a: 'Usher', w: ['Ne-Yo', 'Chris Brown', 'Nelly'], fact: 'Foi a música nº 1 da parada anual da Billboard em 2004.' },
   { sub: 'anos2000', q: 'Qual banda gravou "Um Minuto para o Fim do Mundo" (2005)?', a: 'CPM 22', w: ['Fresno', 'Charlie Brown Jr.', 'Detonautas'], fact: 'A música está no álbum "Felicidade Instantânea", de 2005.' },
+
+  // ===== ROCK (extra 2) =====
+  { sub: 'rock', q: 'Qual álbum dos Rolling Stones (1972) foi gravado em boa parte no porão da mansão Nellcôte, na França?', a: 'Exile on Main St.', w: ['Sticky Fingers', 'Let It Bleed', 'Some Girls'], fact: 'Keith Richards alugou a mansão na Riviera Francesa, e a banda gravou lá com um estúdio móvel.' },
+  { sub: 'rock', q: 'Qual banda lançou o álbum "Selvagem?" (1986), que traz "Alagados"?', a: 'Paralamas do Sucesso', w: ['Titãs', 'Ultraje a Rigor', 'Ira!'], fact: 'O disco misturou o rock da banda com reggae e ritmos afro-latinos.' },
+  { sub: 'rock', q: 'Qual vocalista do AC/DC morreu em 1980 e foi substituído por Brian Johnson?', a: 'Bon Scott', w: ['Phil Lynott', 'Steve Marriott', 'Brian Connolly'], fact: 'Com Brian Johnson, a banda lançou "Back in Black" ainda em 1980.' },
+  { sub: 'rock', q: 'Qual álbum do Radiohead, de 1997, traz "Paranoid Android" e "Karma Police"?', a: 'OK Computer', w: ['The Bends', 'Kid A', 'In Rainbows'], fact: 'Coproduzido por Nigel Godrich, o disco levou um Grammy de música alternativa em 1998.' },
+  { sub: 'rock', q: 'Qual banda de Brasília gravou "Até Quando Esperar"?', a: 'Plebe Rude', w: ['Capital Inicial', 'Legião Urbana', 'Detrito Federal'], fact: 'A música está no disco de estreia da banda, "O Concreto Já Rachou".' },
+
+  // ===== POP (extra 2) =====
+  { sub: 'pop', q: 'Qual álbum de Dua Lipa, de 2020, traz "Levitating" e "Don\'t Start Now"?', a: 'Future Nostalgia', w: ['Radical Optimism', 'Dua Lipa', 'Positions'], fact: 'O disco rendeu a ela o Grammy de Melhor Álbum Vocal Pop.' },
+  { sub: 'pop', q: 'Antes de Rihanna, "Umbrella" (2007) foi oferecida a qual cantora, mas a gravadora dela recusou?', a: 'Britney Spears', w: ['Christina Aguilera', 'Beyoncé', 'Kelly Clarkson'], fact: 'A música foi composta por The-Dream e Tricky Stewart e tem participação de Jay-Z.' },
+  { sub: 'pop', q: 'Qual cantor lançou o álbum "FutureSex/LoveSounds" (2006)?', a: 'Justin Timberlake', w: ['Usher', 'Robin Thicke', 'Ne-Yo'], fact: 'Coproduzido por Timbaland, o disco traz "SexyBack" e "My Love".' },
+  { sub: 'pop', q: 'Em qual reality show o One Direction foi formado, em 2010?', a: 'The X Factor', w: ['Britain\'s Got Talent', 'American Idol', 'Pop Idol'], fact: 'Os cinco se inscreveram como solistas, foram unidos em grupo e terminaram em 3º lugar.' },
+  { sub: 'pop', q: 'Qual cantora lançou o álbum "Sour" (2021), com "drivers license"?', a: 'Olivia Rodrigo', w: ['Sabrina Carpenter', 'Billie Eilish', 'Gracie Abrams'], fact: 'Antes, ela atuava na série "High School Musical: O Musical: A Série", do Disney+.' },
+
+  // ===== K-POP (extra 2) =====
+  { sub: 'kpop', q: 'Qual foi a primeira música de um artista sul-coreano a chegar ao 1º lugar da Billboard Hot 100?', a: 'Dynamite', w: ['Gangnam Style', 'Butter', 'Ddu-Du Ddu-Du'], fact: 'O BTS chegou ao topo em 2020. Em 2012, "Gangnam Style", de PSY, tinha parado no 2º lugar.' },
+  { sub: 'kpop', q: 'Qual empresa lançou os grupos Stray Kids e ITZY?', a: 'JYP Entertainment', w: ['SM Entertainment', 'YG Entertainment', 'Cube Entertainment'], fact: 'A JYP foi fundada pelo cantor e produtor Park Jin-young, o J.Y. Park.' },
+  { sub: 'kpop', q: 'Qual grupo da SM, que estreou em 1996, é considerado o primeiro "idol group" do K-pop?', a: 'H.O.T.', w: ['Shinhwa', 'g.o.d', 'Sechs Kies'], fact: 'O sucesso do H.O.T. criou o modelo de grupos treinados e lançados por empresas.' },
+  { sub: 'kpop', q: 'Qual grupo feminino gravou "Gee" (2009), um dos maiores hits da história do K-pop?', a: 'Girls\' Generation', w: ['Wonder Girls', '2NE1', 'KARA'], fact: 'O grupo da SM estreou em 2007 com nove integrantes.' },
+  { sub: 'kpop', q: 'Qual grupo masculino da Big Hit estreou em 2019 com a música "Crown"?', a: 'TOMORROW X TOGETHER', w: ['ENHYPEN', 'ATEEZ', 'TREASURE'], fact: 'Conhecido como TXT, foi o segundo grupo masculino da empresa, depois do BTS.' },
+
+  // ===== METAL (extra 2) =====
+  { sub: 'metal', q: 'Quem era o vocalista do Iron Maiden antes da entrada de Bruce Dickinson?', a: 'Paul Di\'Anno', w: ['Blaze Bayley', 'Biff Byford', 'Graham Bonnet'], fact: 'Di\'Anno cantou nos dois primeiros discos: "Iron Maiden" (1980) e "Killers" (1981).' },
+  { sub: 'metal', q: 'Qual banda alemã de metal industrial gravou "Du Hast"?', a: 'Rammstein', w: ['Scorpions', 'Accept', 'Helloween'], fact: 'A música está no álbum "Sehnsucht", de 1997.' },
+  { sub: 'metal', q: 'Qual é o nome oficial do álbum do Metallica de 1991, conhecido como "Black Album"?', a: 'Metallica', w: ['Load', '...And Justice for All', 'Reload'], fact: 'Produzido por Bob Rock, traz "Enter Sandman" e "Nothing Else Matters".' },
+  { sub: 'metal', q: 'Depois de sair do Sepultura, Max Cavalera fundou qual banda?', a: 'Soulfly', w: ['Ratos de Porão', 'Krisiun', 'Korzus'], fact: 'Max deixou o Sepultura no fim de 1996, e o Soulfly lançou o primeiro disco em 1998.' },
+  { sub: 'metal', q: 'Qual guitarrista gravou "Crazy Train" com Ozzy e morreu num acidente aéreo em 1982?', a: 'Randy Rhoads', w: ['Zakk Wylde', 'Jake E. Lee', 'Tony Iommi'], fact: 'Rhoads tinha só 25 anos quando o pequeno avião caiu, durante uma turnê.' },
+
+  // ===== MPB (extra 2) =====
+  { sub: 'mpb', q: 'Qual disco coletivo de 1968 virou o manifesto da Tropicália?', a: 'Tropicália ou Panis et Circencis', w: ['Expresso 2222', 'Clube da Esquina', 'Transa'], fact: 'Reuniu Caetano, Gil, Gal, Os Mutantes, Tom Zé e Nara Leão, com arranjos de Rogério Duprat.' },
+  { sub: 'mpb', q: 'Qual grupo lançou "Acabou Chorare" (1972)?', a: 'Novos Baianos', w: ['Doces Bárbaros', 'Os Mutantes', 'A Cor do Som'], fact: 'Em 2007, a Rolling Stone Brasil o elegeu o maior disco da música brasileira.' },
+  { sub: 'mpb', q: 'Qual cantor lançou o álbum "Refazenda" (1975)?', a: 'Gilberto Gil', w: ['Caetano Veloso', 'Moraes Moreira', 'Tom Zé'], fact: 'O disco abre a trilogia "Re", completada por "Refavela" (1977) e "Realce" (1979).' },
+  { sub: 'mpb', q: 'Quem compôs "O Bêbado e a Equilibrista" com João Bosco?', a: 'Aldir Blanc', w: ['Paulo César Pinheiro', 'Vinicius de Moraes', 'Ronaldo Bastos'], fact: 'Na voz de Elis Regina, a música virou o hino da campanha pela Anistia, em 1979.' },
+  { sub: 'mpb', q: 'Quem escreveu a letra de "Travessia", primeiro grande sucesso de Milton Nascimento?', a: 'Fernando Brant', w: ['Ronaldo Bastos', 'Márcio Borges', 'Lô Borges'], fact: 'A música ficou em 2º lugar no Festival Internacional da Canção de 1967.' },
+
+  // ===== SERTANEJO (extra 2) =====
+  { sub: 'sertanejo', q: 'Qual dupla gravou o sucesso "Pense em Mim" (1990)?', a: 'Leandro & Leonardo', w: ['Zezé Di Camargo & Luciano', 'Chrystian & Ralf', 'Gian & Giovani'], fact: 'Leandro morreu em 1998, vítima de um tumor raro.' },
+  { sub: 'sertanejo', q: 'Até 1997, o cantor Daniel fazia dupla com qual parceiro?', a: 'João Paulo', w: ['Marrone', 'Ralf', 'Giovani'], fact: 'João Paulo morreu num acidente de carro em setembro de 1997, e Daniel seguiu carreira solo.' },
+  { sub: 'sertanejo', q: 'Qual dupla gravou "Camaro Amarelo" (2012)?', a: 'Munhoz & Mariano', w: ['Henrique & Juliano', 'Fernando & Sorocaba', 'Thaeme & Thiago'], fact: 'A dupla é de Campo Grande, em Mato Grosso do Sul.' },
+  { sub: 'sertanejo', q: 'O violeiro Tião Carreiro é considerado o criador de qual ritmo caipira?', a: 'Pagode de viola', w: ['Cururu', 'Cateretê', 'Rasqueado'], fact: 'Com Pardinho, ele formou uma das duplas caipiras mais influentes do país.' },
+  { sub: 'sertanejo', q: 'Qual dupla de irmãos é de Palmeirópolis, no Tocantins?', a: 'Henrique & Juliano', w: ['Zé Neto & Cristiano', 'Maiara & Maraisa', 'Bruno & Marrone'], fact: 'A dupla estourou com "Cuida Bem Dela", de 2013.' },
+
+  // ===== BREGA (extra 2) =====
+  { sub: 'brega', q: 'Quem gravou o original de "Você Não Me Ensinou a Te Esquecer", regravada por Caetano?', a: 'Fernando Mendes', w: ['Wando', 'José Augusto', 'Bartô Galeno'], fact: 'A versão de Caetano entrou na trilha do filme "Lisbela e o Prisioneiro" (2003).' },
+  { sub: 'brega', q: 'O que as fãs costumavam jogar no palco nos shows de Wando?', a: 'Calcinhas', w: ['Rosas', 'Lenços', 'Chaveiros'], fact: 'Wando dizia guardar uma coleção com milhares de peças recebidas das fãs.' },
+  { sub: 'brega', q: 'Antes da carreira solo, Gaby Amarantos liderava qual banda de tecnobrega?', a: 'Tecno Show', w: ['Gang do Eletro', 'Banda Uó', 'Banda Calypso'], fact: 'Gaby nasceu no Jurunas, bairro da periferia de Belém.' },
+  { sub: 'brega', q: 'Qual cantor romântico, visto como rival de Roberto Carlos, estourou com "Última Canção" (1968)?', a: 'Paulo Sérgio', w: ['Jerry Adriani', 'Wanderley Cardoso', 'Agnaldo Timóteo'], fact: 'Paulo Sérgio morreu em 1980, com apenas 36 anos.' },
+  { sub: 'brega', q: 'Qual cantora pernambucana viralizou em 2018 com o bregafunk "Envolvimento"?', a: 'MC Loma', w: ['MC Pipokinha', 'Ludmilla', 'Pocah'], fact: 'Ela gravou o hit com as amigas Mirella e Mariely, as "Gêmeas Lacração".' },
+
+  // ===== DANCE (extra 2) =====
+  { sub: 'dance', q: 'Qual grupo gravou "Be My Lover" (1995)?', a: 'La Bouche', w: ['Real McCoy', 'Masterboy', 'Captain Jack'], fact: 'A vocalista Melanie Thornton morreu num acidente aéreo na Suíça, em 2001.' },
+  { sub: 'dance', q: 'Qual grupo sueco gravou "All That She Wants" (1992)?', a: 'Ace of Base', w: ['Roxette', 'Army of Lovers', 'E-Type'], fact: 'O grupo também emplacou "The Sign", a nº 1 da parada anual da Billboard em 1994.' },
+  { sub: 'dance', q: 'Qual grupo de eurodance gravou "Another Night", sucesso de 1994?', a: 'Real McCoy', w: ['Masterboy', 'Captain Hollywood Project', 'Haddaway'], fact: 'Apesar do nome em inglês, o grupo era da Alemanha.' },
+  { sub: 'dance', q: 'Qual projeto holandês gravou "Better Off Alone" (1999)?', a: 'Alice Deejay', w: ['Vengaboys', 'ATB', 'Sash!'], fact: 'A cantora Judith Pronk era o rosto e a voz do projeto.' },
+  { sub: 'dance', q: 'Qual cantora americana gravou "Show Me Love" (1993), clássico da house?', a: 'Robin S', w: ['CeCe Peniston', 'Crystal Waters', 'Martha Wash'], fact: 'O remix do sueco StoneBridge foi o que transformou a faixa em hit mundial.' },
+
+  // ===== DISCO (extra 2) =====
+  { sub: 'disco', q: 'Qual música dos Bee Gees toca na abertura de "Os Embalos de Sábado à Noite"?', a: 'Stayin\' Alive', w: ['Night Fever', 'How Deep Is Your Love', 'More Than a Woman'], fact: 'Na cena, John Travolta caminha pelas ruas do Brooklyn carregando uma lata de tinta.' },
+  { sub: 'disco', q: 'Qual grupo gravou "Ladies\' Night" (1979) e "Celebration"?', a: 'Kool & the Gang', w: ['Commodores', 'Heatwave', 'The Gap Band'], fact: '"Celebration" chegou ao 1º lugar da Billboard Hot 100 no início de 1981.' },
+  { sub: 'disco', q: 'Qual cantor de voz grave comandava a Love Unlimited Orchestra?', a: 'Barry White', w: ['Isaac Hayes', 'Lou Rawls', 'Teddy Pendergrass'], fact: 'A orquestra chegou ao 1º lugar nos EUA em 1974 com o instrumental "Love\'s Theme".' },
+  { sub: 'disco', q: 'Qual cantora gravou a versão disco de "Don\'t Leave Me This Way" (1976)?', a: 'Thelma Houston', w: ['Anita Ward', 'Candi Staton', 'Linda Clifford'], fact: 'A gravação venceu o Grammy de Melhor Performance Vocal Feminina de R&B.' },
+  { sub: 'disco', q: 'Qual grupo gravou "Funkytown" (1980)?', a: 'Lipps Inc.', w: ['A Taste of Honey', 'The Trammps', 'Chic'], fact: 'O projeto foi criado pelo produtor Steven Greenberg em Minneapolis, nos EUA.' },
+
+  // ===== ANOS 80 (extra 2) =====
+  { sub: 'anos80', q: 'Qual álbum do U2, de 1987, traz "With or Without You"?', a: 'The Joshua Tree', w: ['War', 'Achtung Baby', 'The Unforgettable Fire'], fact: 'O disco venceu o Grammy de Álbum do Ano em 1988.' },
+  { sub: 'anos80', q: 'Qual dupla britânica gravou "Tainted Love" (1981)?', a: 'Soft Cell', w: ['Erasure', 'Pet Shop Boys', 'Yazoo'], fact: 'É uma regravação de uma música soul gravada por Gloria Jones em 1964.' },
+  { sub: 'anos80', q: 'Qual banda, com a vocalista Virginie, gravou "Beat Acelerado" (1985)?', a: 'Metrô', w: ['Rádio Táxi', 'Kid Abelha', 'Gang 90'], fact: 'A vocalista Virginie Boutaud nasceu na França.' },
+  { sub: 'anos80', q: 'Quem compôs "We Are the World" (1985) com Lionel Richie?', a: 'Michael Jackson', w: ['Stevie Wonder', 'Bob Geldof', 'Prince'], fact: 'A gravação, com dezenas de astros, foi produzida por Quincy Jones.' },
+  { sub: 'anos80', q: 'Qual banda britânica gravou "Rio" (1982)?', a: 'Duran Duran', w: ['Spandau Ballet', 'Tears for Fears', 'Culture Club'], fact: 'O clipe, com a banda num iate, foi gravado em Antígua, no Caribe.' },
+
+  // ===== ANOS 2000 (extra 2) =====
+  { sub: 'anos2000', q: 'Qual rapper divide com Shakira o hit "Hips Don\'t Lie" (2006)?', a: 'Wyclef Jean', w: ['Pitbull', 'Sean Paul', 'Alejandro Sanz'], fact: 'Wyclef ficou famoso nos anos 90 como integrante dos Fugees, com Lauryn Hill.' },
+  { sub: 'anos2000', q: 'Qual banda lançou o álbum "American Idiot" (2004)?', a: 'Green Day', w: ['Blink-182', 'The Offspring', 'Sum 41'], fact: 'O disco virou um musical da Broadway em 2010.' },
+  { sub: 'anos2000', q: 'Qual foi o álbum de estreia dos Strokes, lançado em 2001?', a: 'Is This It', w: ['Room on Fire', 'Hot Fuss', 'Up the Bracket'], fact: 'Nos EUA, a capa original, com uma mão de luva sobre um quadril nu, foi trocada.' },
+  { sub: 'anos2000', q: 'Qual é o álbum de estreia de Pitty, de 2003, que traz "Máscara"?', a: 'Admirável Chip Novo', w: ['Anacrônico', 'Chiaroscuro', 'Setevidas'], fact: 'O disco também tem "Teto de Vidro" e a faixa-título.' },
+  { sub: 'anos2000', q: 'Qual banda carioca lançou o álbum "Ventura" (2003)?', a: 'Los Hermanos', w: ['Skank', 'Pato Fu', 'O Rappa'], fact: 'O primeiro hit da banda foi "Anna Júlia", de 1999.' },
 ];
 
 export default questions;
